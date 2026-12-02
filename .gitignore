@@ -1,0 +1,53 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+
+# ── Environment / secrets ──
+.env
+.venv/
+venv/
+env/
+
+# ── Corpus (confidential assessment data) ──
+corpus/
+
+# ── Cache / index ──
+.cache/
+
+# ── Model cache ──
+models/
+*.gguf
+*.bin
+
+# ── Generated outputs ──
+answers.jsonl
+trace.jsonl
+
+# ── Assessment materials ──
+Take-home Policy Q&A Test.pdf
+questions_practice.jsonl
+
+# ── Temporary inspection outputs ──
+_inspect_*.py
+_inspect_*.txt
+corpus_inspection_*.json
+corpus_inspection_*.txt
+tests/_syn_*
+
+# ── IDE / OS ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+Thumbs.db
+.DS_Store
+
+# ── Misc ──
+*.log

@@ -1,0 +1,16 @@
+# PolicyQA-AI dependencies
+# Python 3.12 on Windows – all packages verified with Windows wheels
+
+# ── Phase 1: Ingestion, chunking, metadata ──
+PyMuPDF==2.2                    # PDF text extraction fallback, page validation & table extraction
+
+# ── Phase 2: Retrieval, embeddings & BM25 ──
+sentence-transformers==6.3.0    # BAAI/bge-small-en-v1.5 CPU embeddings
+rank-bm25==0.2.2                # BM25Okapi sparse keyword retrieval
+numpy==2.5.5                    # Vectorized cosine similarity & index storage
+
+# ── Phase 4: Local LLM HTTP client ──
+requests==2.34.2                # Lightweight HTTP client for Ollama /api/chat
+
+# ── Testing ──
+pytest==9.2.0                   # Test framework
