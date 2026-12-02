@@ -29,4 +29,4 @@ Optional: `LLM_TIMEOUT_SECONDS` (default `240`; `300` used for `gemma3:4b` on CP
 ## Limitations, Future Improvements & Time Spent
 - **Limitations**: Prototype (not production-ready). Small 4B local models on CPU still occasionally conflate adjacent table columns (`p01`, `u06`) or multi-edition exclusivity (`p05`).
 - **With More Time**: Use a 7B+ local model or cross-encoder reranker on GPU, and add full-page layout-aware table indexing during cold build.
-- **Time Spent**: `[Time spent: please update with your actual hours before submission]`
+- **Time Spent**: Approximately 6 hours, including implementation, testing, evaluation, and documentation.
